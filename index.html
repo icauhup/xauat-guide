@@ -6,14 +6,27 @@
   <title>建大筑学 · 西建大学生导航</title>
   <meta name="description" content="西安建筑科技大学学生常用入口、校历、校园指南、工具和课程资料。">
   <style>
+    :root {
+      --crest-brown: #a06f44;
+      --crest-cream: #fae9cd;
+      --brown-dark: #694329;
+      --brown-ink: #352418;
+      --cream-light: #fffaf1;
+      --border-warm: #d5bea7;
+    }
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      background: #f5f2eb;
-      color: #263630;
+      background: var(--crest-cream);
+      color: var(--brown-ink);
       font: 16px/1.75 system-ui, "Microsoft YaHei", sans-serif;
     }
-    header { background: #173b32; color: #fff9ee; padding: 52px 0 36px; }
+    header {
+      background: var(--brown-dark);
+      color: var(--crest-cream);
+      border-bottom: 4px solid var(--crest-brown);
+      padding: 52px 0 36px;
+    }
     header h1 { margin: 0; font-size: clamp(2.5rem, 8vw, 4.5rem); }
     .wrap { width: min(100% - 32px, 960px); margin-inline: auto; }
     nav, .quick { display: flex; flex-wrap: wrap; gap: 8px 20px; }
@@ -28,24 +41,32 @@
     }
     article {
       padding: 18px;
-      border: 1px solid #ded8cc;
+      border: 1px solid var(--border-warm);
       border-radius: 12px;
-      background: #fffdf8;
+      background: var(--cream-light);
     }
     ul { margin: 0; padding-left: 1.3rem; }
-    a { color: #165c49; text-underline-offset: 3px; }
+    a { color: var(--brown-dark); text-underline-offset: 3px; }
     label { display: block; margin: 8px 0; }
     input, button { max-width: 100%; padding: 7px; font: inherit; }
+    input {
+      background: var(--cream-light);
+      color: var(--brown-ink);
+      border: 1px solid var(--crest-brown);
+      border-radius: 5px;
+    }
     button {
       border: 0;
       border-radius: 5px;
-      background: #173b32;
-      color: white;
+      background: var(--brown-dark);
+      color: var(--cream-light);
       padding-inline: 16px;
       cursor: pointer;
     }
+    :focus-visible { outline: 2px solid var(--brown-dark); outline-offset: 3px; }
+    header :focus-visible { outline-color: var(--crest-cream); }
     output { display: block; margin-top: 8px; }
-    footer { border-top: 1px solid #ded8cc; padding-block: 24px; }
+    footer { border-top: 1px solid var(--border-warm); padding-block: 24px; }
   </style>
 </head>
 <body>
